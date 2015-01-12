@@ -1,5 +1,3 @@
-# How do we release?
-
 iCAS is released either when a feature is ready or when a sufficient amount of changes have accumulated. There is no fixed schedule and no coordination with other releases unless necessary.
 
 Each release is first pushed to the sandbox so that the partners can test it for up to a week before we push it to production. Hotfix releases are pushed to both sandbox or production at any time. 
@@ -11,3 +9,5 @@ We will try hard to avoid breaking changes but will deprecate features over time
 The iCAS documentation is the only valid reference which describes how the iCAS APIs are supposed to be used. Other ways may exist because of bugs or side effects in our code but if they are not documented then they can be removed or changed at any time without warning or announcement. Partners are expected to read and follow the documentation and raise issues with the iCAS team where the documentation is not clear. 
 
 iCAS expects the partners to follow release announcements, examine changelogs and test sandbox releases for compatibility and communicate issues in a timely fashion. 
+
+© 2015 - The iCAS Team

@@ -8,6 +8,8 @@ We currently have the following documentation online:
  * Documentation of the sandbox API (next version) is on http://mp.lp.icas.ecg.so/api/sellside/doc/
  * Changelogs can be found on this Wiki
 
+Please also read [How we release](https://github.com/ecg-icas/icas/wiki/How-do-we-release) to understand how we handle new versions, bugfixes, etc.
+
 If you have questions then please join our [Google+ community](https://plus.google.com/communities/110150351420667771335?cfem=1). 
 
 For bugs and feature requests please open a Github issue.

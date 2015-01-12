@@ -14,4 +14,4 @@ For bugs and feature requests please open a Github issue.
 
 Have fun and a happy 2015
 
-Your iCAS Team
+© 2015 - The iCAS Team

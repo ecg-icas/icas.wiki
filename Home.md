@@ -4,8 +4,10 @@ On this Github repo we will be hosting documentation, changelogs and open source
 
 We currently have the following documentation online:
 
- * Documentation of the production API is on https://admarkt.marktplaats.nl/api/sellside/doc/
- * Documentation of the sandbox API (next version) is on http://mp.lp.icas.ecg.so/api/sellside/doc/
+ * Documentation of the production API is on http://ecg-icas.github.io/icas/doc/prod/
+ * Documentation of the sandbox API is on http://ecg-icas.github.io/icas/doc/sandbox/
+ * Documentation of the latest API (unreleased) is on http://ecg-icas.github.io/icas/doc/next/
+ * Documentation of the 0.xx API (historical) is on http://ecg-icas.github.io/icas/doc/0.xx/
  * Changelogs can be found on this Wiki
 
 Please also read [How we release](https://github.com/ecg-icas/icas/wiki/How-do-we-release) to understand how we handle new versions, bugfixes, etc.

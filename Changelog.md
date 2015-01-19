@@ -1,6 +1,7 @@
 # Release 20150119-f8060a49a9
-#### Sandbox: Mon, 19 Jan 2015
-#### Production: Thu, 22 Jan 2015 (planned)
+
+    Sandbox:    Mon, 19 Jan 2015
+    Production: Thu, 22 Jan 2015 (planned)
 
 * Sellside provides image src in "GET /ad" calls for images uploaded via the frontend
 * Sellside documentation has moved to github.com, added "scope" info

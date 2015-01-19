@@ -1,4 +1,4 @@
-# Release 20150119-f8060a49a9
+# Release f8060a49a9
 
     Sandbox:    Mon, 19 Jan 2015
     Production: Thu, 22 Jan 2015 (planned)

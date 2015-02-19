@@ -10,3 +10,19 @@
 * Sellside does not re-download images which have not expired (based on Last-Modified and ETag headers)
 * Sellside returns "406 Not Acceptable" response when content-negotiation fails
 * Sellside NPE fix for "GET /report" requests without "date" param (correctly returns 400 instead of 500)
+
+# Release f8060a49a9
+
+    Sandbox:    Thu, 19 Feb 2015
+    Production: Wed, 25 Feb 2015 (planned)
+
+* [Bugfix] Users who login via https://admarkt.marktplaats.nl/logon.html (without &target parameter) end up on a 503 error page
+* [Bugfix[ ShippingCosts are rendered with 10 times bigger value (https://github.com/ecg-icas/icas/issues/3)
+* [Bugfix] Image caching prevents image download when no ETag/Last-Modified values exist (https://github.com/ecg-icas/icas/issues/5)
+* [Bugfix] "GET /report v2" returns wrong "spentBudget" value when no performance record is available for an ad
+* Updated expired EPS token for DBA
+* Updated Go version to 1.4.4
+* Frontend and API return the same performance predictions (https://github.com/ecg-icas/icas/issues/1)
+* Added funnel endpoints for ad performance prediction: GET /ad/{id}/funnel and GET /category/{id}/funnel
+* Invalid url error for a valid url (https://github.com/ecg-icas/icas/issues/2)
+* Some image URLs are not accepted (https://github.com/ecg-icas/icas/issues/7)

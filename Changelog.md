@@ -8,7 +8,7 @@
 * [Bugfix] Image caching prevents image download when no ETag/Last-Modified values exist (https://github.com/ecg-icas/icas/issues/5)
 * [Bugfix] "GET /report v2" returns wrong "spentBudget" value when no performance record is available for an ad
 * Updated expired EPS token for DBA
-* Updated Go version to 1.4.4
+* Updated Go version to 1.4.1
 * Frontend and API return the same performance predictions (https://github.com/ecg-icas/icas/issues/1)
 * Invalid url error for a valid url (https://github.com/ecg-icas/icas/issues/2)
 * Some image URLs are not accepted (https://github.com/ecg-icas/icas/issues/7)

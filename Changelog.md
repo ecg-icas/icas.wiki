@@ -11,7 +11,7 @@
 * Sellside returns "406 Not Acceptable" response when content-negotiation fails
 * Sellside NPE fix for "GET /report" requests without "date" param (correctly returns 400 instead of 500)
 
-# Release f8060a49a9
+# Release e2253a3b8a
 
     Sandbox:    Thu, 19 Feb 2015
     Production: Wed, 25 Feb 2015 (planned)

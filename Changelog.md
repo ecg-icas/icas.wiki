@@ -1,4 +1,4 @@
-# Release e2253a3b8a
+# Release beceab4f3c
 
     Sandbox:    Thu, 19 Feb 2015
     Production: Wed, 25 Feb 2015 (planned)
@@ -12,6 +12,7 @@
 * Frontend and API return the same performance predictions (https://github.com/ecg-icas/icas/issues/1)
 * Invalid url error for a valid url (https://github.com/ecg-icas/icas/issues/2)
 * Some image URLs are not accepted (https://github.com/ecg-icas/icas/issues/7)
+* Added funnel endpoints for ad performance prediction: GET /ad/{id}/funnel and GET /category/{id}/funnel
 
 # Release f8060a49a9
 

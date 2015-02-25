@@ -1,4 +1,20 @@
-# Release ~~20cb887076~~
+# Release ~~6686e8e37d~~
+
+    Sandbox:    Thu, 25 Feb 2015
+    Production: Mon, 2 Mar 2015
+
+* [Bugfix] Users who login via https://admarkt.marktplaats.nl/logon.html (without &target parameter) end up on a 503 error page
+* [Bugfix] ShippingCosts are rendered with 10 times bigger value (https://github.com/ecg-icas/icas/issues/3)
+* [Bugfix] Image caching prevents image download when no ETag/Last-Modified values exist (https://github.com/ecg-icas/icas/issues/5)
+* [Bugfix] "GET /report v2" returns wrong "spentBudget" value when no performance record is available for an ad
+* Updated expired EPS token for DBA
+* Updated Go version to 1.4.1
+* Frontend and API return the same performance predictions (https://github.com/ecg-icas/icas/issues/1)
+* Invalid url error for a valid url (https://github.com/ecg-icas/icas/issues/2)
+* Some image URLs are not accepted (https://github.com/ecg-icas/icas/issues/7)
+* Added funnel endpoints for ad performance prediction: GET /ad/{id}/funnel and GET /category/{id}/funnel
+
+# Release ~~e2253a3b8a~~
 
     Sandbox:    Thu, 19 Feb 2015
     Production: postponed

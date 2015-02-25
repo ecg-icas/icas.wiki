@@ -1,4 +1,4 @@
-# Release ~~6686e8e37d~~
+# Release 6686e8e37d
 
     Sandbox:    Thu, 25 Feb 2015
     Production: Mon, 2 Mar 2015

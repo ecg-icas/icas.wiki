@@ -12,7 +12,7 @@
 * Frontend and API return the same performance predictions (https://github.com/ecg-icas/icas/issues/1)
 * Invalid url error for a valid url (https://github.com/ecg-icas/icas/issues/2)
 * Some image URLs are not accepted (https://github.com/ecg-icas/icas/issues/7)
-* Added funnel endpoints for ad performance prediction: GET /ad/{id}/funnel and GET /category/{id}/funnel
+* Added funnel endpoints for ad performance prediction: [GET /ad/{id}/funnel](http://ecg-icas.github.io/icas/doc/sandbox/reference/get-ad-id-funnel.html) and [GET /category/{id}/funnel](http://ecg-icas.github.io/icas/doc/sandbox/reference/get-category-id-funnel.html)
 
 # Release ~~e2253a3b8a~~
 

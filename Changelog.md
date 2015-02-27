@@ -1,7 +1,7 @@
 # Release 6686e8e37d
 
     Sandbox:    Thu, 25 Feb 2015
-    Production: Wed,  4 Mar 2015
+    Production: Mon,  2 Mar 2015, 13:00 (moved forward from Wed,  4 Mar 2015)
 
 * [Bugfix] Users who login via https://admarkt.marktplaats.nl/logon.html (without &target parameter) end up on a 503 error page
 * [Bugfix] ShippingCosts are rendered with 10 times bigger value (https://github.com/ecg-icas/icas/issues/3)

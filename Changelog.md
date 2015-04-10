@@ -1,3 +1,24 @@
+# Release f59f397b83
+
+    Sandbox:    Fri, 10 Apr 2015
+    Production: Thu, 16 Apr 2015, 13:00
+
+* Support for additional date format for Last-Modified header ("Fri, Nov
+6 08:49:37 2015 GMT")
+* Editing of deleted ads is not allowed
+* Image source URLs must have a protocol
+* Added /feed endpoint
+* Added response charset encoding (utf-8)
+* Updated "BudgetReached" e-mail
+* Updated "BudgetMarkerReached" e-mail
+
+Issues resolved prior to this release via hotfix on April 09, 2015:
+* Requesting performance report using "read" scope fails with an "401
+Unauthorized" error (https://github.com/ecg-icas/icas/issues/11)
+* Pausing an add with enough budget results in an "insufficient budget"
+error (https://github.com/ecg-icas/icas/issues/10)
+
+
 # Release 6686e8e37d
 
     Sandbox:    Thu, 25 Feb 2015

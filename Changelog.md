@@ -1,6 +1,6 @@
 # Release f59f397b83
 
-    Sandbox:    Fri, 10 Apr 2015
+    Sandbox:    Mon, 13 Apr 2015
     Production: Thu, 16 Apr 2015, 13:00
 
 * Support for additional date format for Last-Modified header ("Fri, Nov

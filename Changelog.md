@@ -11,6 +11,7 @@
 * Added response charset encoding (utf-8)
 * Updated "BudgetReached" e-mail
 * Updated "BudgetMarkerReached" e-mail
+* Removed "Buy It Now"
 
 Issues resolved prior to this release via hotfix on April 09, 2015:
 * Requesting performance report using "read" scope fails with an "401

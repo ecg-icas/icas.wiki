@@ -1,3 +1,16 @@
+# Release 8a60d377cc
+
+    Sandbox:    Mon, 15 Apr 2015
+    Production: Tue, 23 Jun 2015, 01:00
+
+* Added region support for ads
+* Added reporting endpoints
+* Added /feed/status and /feed/config endpoints
+* Updated budget email templates
+* Updated authorisation scopes
+* Updated category tree
+* Dropped GET /category v2 call as it redundant with GET /category/0
+
 # Release 0a09da44d0
 
     Sandbox:    Mon, 13 Apr 2015

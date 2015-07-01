@@ -1,3 +1,11 @@
+# Release 3d2f6632e2 (hotfix)
+
+    Sandbox:    Wed, 01 Jun 2015
+    Production: Wed, 01 Jul 2015
+
+* Bugfix enriching car ads
+* Bugfix setting location in the frontend UI ("Heel Nederland" vs "Mijn Locatie")
+
 # Release 8a60d377cc
 
     Sandbox:    Mon, 15 Apr 2015

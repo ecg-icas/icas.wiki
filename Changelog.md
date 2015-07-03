@@ -1,3 +1,10 @@
+# Release a2e7b382c3
+
+    Sandbox:    Fri, 03 Jun 2015
+    Production: Fri, 03 Jul 2015
+
+* Bugfix for 30 sec call to GET /ad
+
 # Release 3d2f6632e2 (hotfix)
 
     Sandbox:    Wed, 01 Jun 2015

@@ -1,10 +1,10 @@
 # Release 1d18c774b3
 
     Sandbox:    Fri, 10 Jul 2015
-    Production: 
+    Production: Fri, 10 Jul 2015
 
 * Bug fix: validate paused ads when reactivating
-* Sorting in the Sellside API can only be done on DATE_CREATED and DATE_LAST_UPDATED
+* Sorting in the Sellside API can only be done on DATE_CREATED, DATE_LAST_UPDATED and STATUS
 
 # Release 1d9e108bdd
 

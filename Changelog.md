@@ -1,13 +1,13 @@
 # Release 1d9e108bdd
 
-    Sandbox:    Fri, 03 Jun 2015
+    Sandbox:    Fri, 03 Jul 2015
     Production: Fri, 03 Jul 2015
 
 * Speedup GET /ad without start/end dates
 
 # Release 3d2f6632e2 (hotfix)
 
-    Sandbox:    Wed, 01 Jun 2015
+    Sandbox:    Wed, 01 Jul 2015
     Production: Wed, 01 Jul 2015
 
 * Bugfix enriching car ads

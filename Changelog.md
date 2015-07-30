@@ -1,9 +1,12 @@
-# Release deee176b38
+# Release 5d43b3382
 
-    Sandbox:    Fri, 24 Jul 2015
-    Production: ?
+     Sandbox:    Thu, 30 Jul 2015
+     Production: Wed, 5 Aug 2015 (planned)
 
-* Various refactorings
+ * Various internal refactorings and cleanup
+ * fix password reset link not working
+ * improved DBA's oauth & login page theme
+ * updated category tree, some attributes' labels / values had trailing spaces
 
 # Release 1d18c774b3
 

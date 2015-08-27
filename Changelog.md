@@ -1,9 +1,10 @@
-# Release 9da8106f64
+# Release e2b6328871
 
-     Sandbox:    Fri, 14 Aug 2015
-     Production: Week 34 2015 (planned)
+     Sandbox:    Thu, 27 Aug 2015
+     Production: Week 36 2015 (planned)
 
  * Add 'allowPaypal' option for ads to Sellside API
+ * Small bugfixes and refactorings
 
 # Release f412365f92
 

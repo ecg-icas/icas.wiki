@@ -4,7 +4,7 @@
      Production: Week 36 2015 (planned)
 
  * Add 'allowPaypal' option for ads to Sellside API
- * bugfix when ad has higher total budget than allowed in category
+ * bugfix in validation when ad has higher total budget than allowed in category
  * internal changes
 
 # Release f412365f92

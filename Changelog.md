@@ -1,3 +1,12 @@
+# Release 1312201efd
+
+     Sandbox:    Wed, 9 Sep 2015
+     Production: Thu, 11 Sep 2015
+
+ * internal changes
+ * some categories now allow for shipping options
+ * small bugfixes in frontend w.r.t. budgets and cpc suggestions
+
 # Release 04f7fe3d8f
 
      Sandbox:    Wed, 3 Sep 2015

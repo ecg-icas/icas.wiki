@@ -4,7 +4,7 @@
      Production: Tue, 15 Sep 2015
 
  * internal changes
- * CFP is stricter on high velocity clicks (150 per IP, was 500)
+ * CFP is stricter on high velocity clicks for MP only (150 per IP, was 500)
 
 # Release 1312201efd
 

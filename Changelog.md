@@ -1,3 +1,11 @@
+# Release c26d1328fc
+
+     Sandbox:    Tue, 15 Sep 2015
+     Production: Tue, 15 Sep 2015
+
+ * internal changes
+ * CFP is stricter on high velocity clicks (150 per IP, was 500)
+
 # Release 1312201efd
 
      Sandbox:    Wed, 9 Sep 2015

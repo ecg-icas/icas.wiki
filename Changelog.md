@@ -5,7 +5,8 @@
 
  * internal changes
  * updated the minimum CPC for some MP categories
- * updated boolean attribute identifier to BOOL instead of BOOLEAN as specified in our API docs 
+ * updated boolean attribute identifier to BOOL instead of BOOLEAN as specified in our API docs
+ * phone number validation is only based on length
 
 # Release c26d1328fc
 

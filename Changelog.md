@@ -1,3 +1,11 @@
+# Release baf5b5ec8c
+
+     Sandbox:    Tue, 22 Sep 2015
+     Production: Tue, 22 Sep 2015
+
+ * internal changes
+ * updated the minimum CPC for some MP categories
+
 # Release c26d1328fc
 
      Sandbox:    Tue, 15 Sep 2015

@@ -1,10 +1,11 @@
-# Release baf5b5ec8c
+# Release 7e0960e86a
 
      Sandbox:    Tue, 22 Sep 2015
      Production: Tue, 22 Sep 2015
 
  * internal changes
  * updated the minimum CPC for some MP categories
+ * updated boolean attribute identifier to BOOL instead of BOOLEAN as specified in our API docs 
 
 # Release c26d1328fc
 

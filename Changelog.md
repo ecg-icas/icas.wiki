@@ -3,7 +3,7 @@
      Sandbox:    Fri, 25 Sep 2015
      Production: Fri, 25 Sep 2015
 
- * bugfix pausing or pausing an ad via PUT /ad/status doesn't throw validation errors
+ * bugfix pausing or deleting an ad via PUT /ad/status doesn't throw validation errors
  * internal changes
 
 # Release 7e0960e86a

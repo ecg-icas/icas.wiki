@@ -1,3 +1,12 @@
+# Release ddfdd3347d
+
+     Sandbox:    Fri, 25 Sep 2015
+     Production: Fri, 25 Sep 2015
+
+ * added error messages when placing an ad in a closed or deleted category
+ * pausing or pausing an ad via PUT /ad/status doesn't throw validation errors
+ * internal changes
+
 # Release 7e0960e86a
 
      Sandbox:    Tue, 22 Sep 2015

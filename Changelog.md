@@ -1,3 +1,11 @@
+# Release f214279b44
+
+     Sandbox:    Mon, 12 Oct 2015
+     Production: Tue, 13 Oct 2015
+
+ * added GET /categories call
+ * internal changes
+
 # Release 2c80caad0f
 
      Sandbox:    Fri, 01 Oct 2015

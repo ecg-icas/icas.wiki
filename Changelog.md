@@ -1,3 +1,11 @@
+# Release c892c4dabe
+
+     Sandbox:    Wed, 28 Oct 2015
+     Production: Thu, 29 Oct 2015
+
+ * internal changes
+ * added GET /ad v4, GET /ad/{id} v3, POST /ad/ v3
+
 # Release 315e4144cd
 
      Sandbox:    Tue, 20 Oct 2015

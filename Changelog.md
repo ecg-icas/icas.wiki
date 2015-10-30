@@ -1,3 +1,12 @@
+# Release 89ad7e021e
+
+     Sandbox:    Fri, 30 Oct 2015
+     Production: Fri, 30 Oct 2015
+
+ * internal changes
+ * reverted GET /ad v4, GET /ad/{id} v3, POST /ad/ v3
+ * Invalid price error is not thrown anymore when "price" field is supplied and price type does not mandate it
+
 # Release c892c4dabe
 
      Sandbox:    Wed, 28 Oct 2015

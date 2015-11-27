@@ -1,3 +1,14 @@
+# Release f9d810feaf
+
+     Sandbox:    Fri, 27 Nov 2015
+     Production: Fri, 27 Nov 2015
+
+ * Only redirect to clickout url for active ads
+ * Fix attribute handling for XML feeds
+ * Fix display url/vanity url for XML feeds
+ * Fix bogus warning for insufficient cpc in web console
+ * Fix broken feed status in web console
+
 # Release 808c3fd41d
 
      Sandbox:    Thu, 19 Nov 2015

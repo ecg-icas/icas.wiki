@@ -1,3 +1,18 @@
+# Release 1ed1129106
+
+     Sandbox:    Tue, 15 Dec 2015
+     Production: Wed, 16 Dec 2015
+
+* fix where feed imports could activate deleted ads again
+* add region to report downloads
+* disable default shipping options for feed ads
+* add deprecation code which will cause 404s for deprecated endpoints from 2015-02-01
+* titleKeywords param in /ad will now trigger phrase search instead of n words separated by comma
+* allow providing of ACTIVE/PAUSED status in feed ads
+* DBA & KCJA console: default # ads now 50
+* sellside /ad status parameter now has no overlap in statuses anymore
+* various internal changes
+
 # Release 808c3fd41d
 
      Sandbox:    Tue, 8 Dec 2015

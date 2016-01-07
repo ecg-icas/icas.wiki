@@ -3,7 +3,8 @@
      Sandbox:    Thu, 7 Jan 2016
      Production: Thu, 7 Jan 2016
 
-* added vendorId field to GET /report (which maps to the externalId in XML feeds)
+* added vendorId field to reports (which maps to the externalId in XML feeds)
+* added region column to downloadable reports
 
 # Release 838be93d70
 

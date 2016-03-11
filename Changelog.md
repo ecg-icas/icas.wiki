@@ -1,3 +1,16 @@
+# Release 634cacbda2 (icas-1610)
+
+    Sandbox:     Mon,  7 Mar 2016
+    Production:  Fri, 11 Mar 2016
+
+* Fix validation for image source urls
+* Upgrade to Go 1.6 and Java 8
+* Fix Hyundai category attributes
+* Allow deletion of ad even when validation fails
+* Console login flow skips grant page
+* Removed deprecated `/feed/status` endpoint from the Sellside API
+* internal fixes 
+
 # Release d200eb065b
 
      Sandbox:    Tue, 9 Feb 2016

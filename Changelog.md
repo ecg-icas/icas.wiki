@@ -1,4 +1,4 @@
-# Release release-icas-1614-5
+# Release icas-1614-5
 
     Sandbox:    --
     Production: Tue,  26 Apr 2016

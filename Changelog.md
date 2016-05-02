@@ -1,3 +1,11 @@
+# Release icas-1614-8
+
+    Sandbox:    Fri, 29 Apr 2016
+    Production: Tue,  3 May 2016
+
+* Minimum cpc changes for Marktplaats
+* internal changes for data analysis
+
 # Release icas-1614-5
 
     Sandbox:    --

@@ -1,5 +1,13 @@
 # Release icas-1614-8
 
+    Sandbox:   --
+    Production: Tue, 3 May 2016
+
+* Slightly more lenient on numbers in XML feeds
+* internal changes for data analysis DBA
+
+# Release icas-1614-8
+
     Sandbox:    Mon, 2 May 2016
     Production: Tue, 3 May 2016
 

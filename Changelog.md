@@ -1,3 +1,12 @@
+# Release icas-1618-rc1
+
+    Sandbox:    Fri, 6 May 2016
+    Production: ---
+
+* provide new OAuth2 endpoint for MP
+* xml feed imports numbers with trailing spaces correctly
+* internal scalability changes
+
 # Release icas-1614-8
 
     Sandbox:   --

@@ -1,3 +1,17 @@
+# Release icas-1618-2
+
+    Sandbox:    Tue, 10 May 2016
+    Production: Tue, 10 May 2016
+
+* Logging fix on icas-1618-1
+
+# Release icas-1618-1
+
+    Sandbox:    --
+    Production: Tue, 10 May 2016
+
+* Bugfix (Nullpointer) on icas-1618
+
 # Release icas-1618
 
     Sandbox:    Tue, 10 May 2016

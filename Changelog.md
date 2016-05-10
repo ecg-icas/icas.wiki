@@ -1,3 +1,10 @@
+# Release icas-1618
+
+    Sandbox:    Tue, 10 May 2016
+    Production: Tue, 10 May 2016
+
+* Minor changes to icas-1618-rc1
+
 # Release icas-1618-rc1
 
     Sandbox:    Fri, 6 May 2016

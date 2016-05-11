@@ -1,3 +1,10 @@
+# Release icas-1618-4
+
+    Sandbox:    Tue, 11 May 2016
+    Production: Tue, 11 May 2016
+
+* (temporary) leniency on supplied ad status in sellside PUT /ad/{id} call
+
 # Release icas-1618-3
 
     Sandbox:    Tue, 10 May 2016

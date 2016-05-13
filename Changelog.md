@@ -5,6 +5,27 @@
 
 * Internal change
 
+# Release icas-1618-8
+
+    Sandbox:    -
+    Production: Thu, 12 May 2016
+
+* Internal change
+
+# Release icas-1618-7
+
+    Sandbox:    -
+    Production: Thu, 12 May 2016
+
+* Fix inconsistent clicks/impressions in report
+
+# Release icas-1618-6
+
+    Sandbox:    -
+    Production: Thu, 12 May 2016
+
+* Fix inconsistent clicks/impressions in console
+
 # Release icas-1618-5
 
     Sandbox:    -

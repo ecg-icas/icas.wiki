@@ -7,7 +7,7 @@
 
 # Release icas-1618-8
 
-    Sandbox:    -
+    Sandbox:    Fri, 13 May 2016
     Production: Thu, 12 May 2016
 
 * Internal change

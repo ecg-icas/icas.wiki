@@ -3,7 +3,9 @@
     Sandbox:  Wed, 18 May 2016
     Production: ---
 
-* Internal improvements
+* Some customer support improvements
+* Feed XSD can be downloaded from the Sellside API
+* Other internal improvements
 
 # Release icas-1618-11
 

@@ -9,8 +9,8 @@
 
 # Release icas-1618-14
 
-    Sandbox:  ---
-    Production: Thu, 20 May 2016
+    Sandbox:  Thu, 20 May 2016
+    Production: ---
 
 # Release icas-1618-12
 

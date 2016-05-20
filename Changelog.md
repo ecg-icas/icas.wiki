@@ -7,6 +7,11 @@
 * Feed XSD can be downloaded from the Sellside API
 * Other internal improvements
 
+# Release icas-1618-14
+
+    Sandbox:  ---
+    Production: Thu, 20 May 2016
+
 # Release icas-1618-12
 
     Sandbox:  Thu, 19 May 2016

@@ -1,10 +1,3 @@
-# Release icas-1621-rc2
-
-    Sandbox:  Tue, 24 May 2016
-    Production: ---
-
-* Internal improvements
-
 # Release icas-1621-rc1
 
     Sandbox:  Mon, 23 May 2016

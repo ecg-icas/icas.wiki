@@ -1,3 +1,11 @@
+# Release icas-1621b
+
+    Sandbox:  Thu, 26 May 2016
+    Production: Tue, 31 May 2016
+
+* Internal stability improvements
+* Feed XSD download is available to customer
+
 # Release icas-1618-17
 
     Sandbox:  ---
@@ -5,10 +13,10 @@
 
 * Internal monitoring improvements
 
-# Release icas-1621b-rc1
+# Release icas-1621b-rc2
 
     Sandbox:  Thu, 26 May 2016
-    Production: ---
+    Production: Tue, 31 May 2016
 
 * Internal stability improvements
 * Internal monitoring improvements

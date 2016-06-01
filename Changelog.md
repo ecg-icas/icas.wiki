@@ -3,14 +3,14 @@
     Sandbox:  ---
     Production: Wed, 1 June 2016
 
-* Internal changes
+* Internal stability improvements
 
 # Release icas-1621b-1
 
     Sandbox:  Tue, 31 May 2016
     Production: ---
 
-* Internal changes
+* Internal stability improvements
 
 # Release icas-1621b
 

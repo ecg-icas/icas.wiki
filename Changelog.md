@@ -1,3 +1,10 @@
+# Release icas-1621b-2
+
+    Sandbox:  ---
+    Production: Wed, 1 June 2016
+
+* Internal changes (new cfp service and missing metrics)
+
 # Release icas-1621b-1
 
     Sandbox:  Tue, 31 May 2016

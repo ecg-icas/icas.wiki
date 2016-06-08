@@ -1,5 +1,12 @@
 # Release icas-1621b-7
 
+    Sandbox:  Wed, 8 June 2016
+    Production: Wed, 8 June 2016
+
+* Internal stability and monitoring
+
+# Release icas-1621b-7
+
     Sandbox:  Mon, 6 June 2016
     Production: Mon, 6 June 2016
 

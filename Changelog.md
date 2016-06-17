@@ -1,7 +1,7 @@
 # Release icas-1621b-10
 
     Sandbox:  -
-    Production: -
+    Production: Thu, 16 June 2016
 
 * Internal stability improvement
 

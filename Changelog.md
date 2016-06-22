@@ -1,3 +1,11 @@
+# Release icas-1625-1
+
+    Sandbox:  Wed, 22 June 2016
+    Production: Wed, 22 June 2016
+
+* Internal stability improvements
+* Sellside API now returns proper error when invalid or no JSON is supplied
+
 # Release icas-1625-rc1
 
     Sandbox:  Fri, 17 June 2016

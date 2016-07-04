@@ -1,7 +1,7 @@
 # Release icas-1626-2
 
     Sandbox:  -
-    Production: -
+    Production: Mon, 4 July 2016
 
 * Internal stability improvements
 

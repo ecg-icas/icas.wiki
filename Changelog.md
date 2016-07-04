@@ -1,3 +1,20 @@
+# Release icas-1626-1
+
+    Sandbox:  Mon, 4 July 2016
+    Production: Mon, 4 July 2016
+
+* Internal stability improvements
+
+# Release icas-1626-rc1
+
+    Sandbox:  Thu, 30 June 2016
+    Production: -
+
+* Internal stability improvements
+* Sellside malformed URL handling improved, HTTP 400 i.o. 500
+* Frontend style updates, removal of feedback form
+* Kijiji.ca fix daily budget timezone issue
+
 # Release icas-1625-6
 
     Sandbox:  -

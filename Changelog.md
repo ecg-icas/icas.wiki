@@ -1,7 +1,28 @@
+# Release icas-1626-10
+
+    Sandbox:  Thu, 7 July 2016
+    Production: Thu, 7 July 2016
+
+* Internal improvements
+
+# Release icas-1626-9
+
+    Sandbox:  Thu, 7 July 2016
+    Production: -
+
+* Internal improvements
+
+# Release icas-1626-8
+
+    Sandbox:  Thu, 7 July 2016
+    Production: -
+
+* Internal improvements
+
 # Release icas-1626-7
 
-    Sandbox:  --
-    Production: Wed, 6 July 2016
+    Sandbox:  Thu, 7 July 2016
+    Production: -
 
 * Internal improvements
 

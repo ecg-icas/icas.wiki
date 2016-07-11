@@ -8,14 +8,14 @@
 # Release icas-1626-12
 
     Sandbox:  -
-    Production: -
+    Production: Fri, 8 July 2016
 
 * Internal stability improvements
 
 # Release icas-1626-11
 
-    Sandbox:  Fri, 8 July 2016
-    Production: -
+    Sandbox: -
+    Production: Fri, 8 July 2016
 
 * Internal stability improvements
 

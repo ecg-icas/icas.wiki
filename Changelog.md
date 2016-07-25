@@ -13,7 +13,7 @@
 # Release icas-1629-rc6
 
     Sandbox:  Thu, 21 July 2016
-    Production: -
+    Production: Fri, 25 July 2016 (prepared)
 
 # Release icas-1629-rc5
 

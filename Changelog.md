@@ -1,7 +1,14 @@
-# Release icas-1629-rc6
+# Release icas-1629
+
+    Sandbox:  Thu, 21 July 2016 (rc6)
+    Production: Fri, 25 July 2016 (prepared)
+
+* internal system and stability improvements
+
+# Release icas-1626-15
 
     Sandbox:  -
-    Production: - (prepared Fri, 22 July 2016)
+    Production: Fri, 22 July 2016
 
 # Release icas-1629-rc6
 

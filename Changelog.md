@@ -26,6 +26,13 @@
 
 * internal system and stability improvements
 
+# Release icas-1630-rc6
+
+    Sandbox:  Fri, 29 July 2016
+    Production: -
+
+* internal system and stability improvements
+
 # Release icas-1630-rc5
 
     Sandbox:  Fri, 29 July 2016

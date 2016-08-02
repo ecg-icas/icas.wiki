@@ -1,7 +1,14 @@
+# Release icas-1630-rc8
+
+    Sandbox:  Tue, 2 Aug 2016
+    Production: -
+
+* internal stability improvements
+
 # Release icas-1629-9
 
     Sandbox:  -
-    Production: Tue, 2 Aug 2016 (prepared)
+    Production: Tue, 2 Aug 2016
 
 * internal stability improvements
 

@@ -1,3 +1,10 @@
+# Release icas-1630-17
+    Sandbox: Mon, 22 Aug 2016
+    Production: Mon, 22 Aug 2016 
+
+* Internal improvements
+* Change internal date/time/timezone handling (no API impact) 
+
 # Release icas-1630-16
     Sandbox: Wed, 17 Aug 2016
     Production: -

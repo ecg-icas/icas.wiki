@@ -1,6 +1,6 @@
 # Release icas-1634
     Sandbox: Fri, 26 Aug 2016 
-    Production: Fri, 26 Aug 2016
+    Production: Mon, 29 Aug 2016 (planned)
 
 * Internal improvements
 * Editing an ad in budget_reached now allowed

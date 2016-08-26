@@ -1,3 +1,14 @@
+# Release icas-1634
+    Sandbox: Fri, 26 Aug 2016 
+    Production: Fri, 26 Aug 2016
+
+* Internal improvements
+* Editing an ad in budget_reached now allowed
+* Added sellside API call to get multiple regions in 1 go
+* KJCA sellername now can be up to 100 chars
+* internal search changes (result set size etc) for MP
+* sync attributes for MP categories
+
 # Release icas-1634-rc4
     Sandbox: Thu, 25 Aug 2016 
     Production: -

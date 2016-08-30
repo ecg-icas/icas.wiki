@@ -1,6 +1,6 @@
 # Release icas-1634-1
     Sandbox: Tue, 30 Aug 2016 
-    Production: -
+    Production: Tue, 30 Aug 2016 
 
 * Internal improvements
 

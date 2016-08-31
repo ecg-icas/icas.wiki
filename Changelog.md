@@ -1,3 +1,9 @@
+# Release icas-1634-2
+    Sandbox: Wed, 31 Aug 2016
+    Production: Wed, 31 Aug 2016 
+
+* fix bug in url length validation
+
 # Release icas-1634-1
     Sandbox: Tue, 30 Aug 2016 
     Production: Tue, 30 Aug 2016 

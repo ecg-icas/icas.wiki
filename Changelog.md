@@ -1,3 +1,10 @@
+# Release icas-1637-rc1
+    Sandbox: Thu, 15 Sep 2016
+    Production: --
+
+* prepare for switching internal search engine
+* change sellside token auth url
+
 # Release icas-1634-2
     Sandbox: Wed, 31 Aug 2016
     Production: Wed, 31 Aug 2016 

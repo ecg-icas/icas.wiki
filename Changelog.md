@@ -1,5 +1,5 @@
 # Release icas-1639-1
-    Sandbox: -
+    Sandbox: Wed, 28 Sept 2016
     Production: Wed, 28 Sep 2016
 
 * internal improvements w.r.t. search

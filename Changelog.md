@@ -1,3 +1,9 @@
+# Release icas-1640-2
+    Sandbox: Tue, 5 Oct 2016
+    Production: Tue, 5 Oct 2016
+
+* internal improvements w.r.t. similaritysearch
+
 # Release icas-1640-1
     Sandbox: Tue, 4 Oct 2016
     Production: Tue, 4 Oct 2016

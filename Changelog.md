@@ -1,4 +1,10 @@
 # Release icas-1640-2
+    Sandbox: Fri, 7 Oct 2016
+    Production: Fri, 7 Oct 2016
+
+* internal improvements w.r.t. search indexing
+
+# Release icas-1640-2
     Sandbox: Tue, 5 Oct 2016
     Production: Tue, 5 Oct 2016
 

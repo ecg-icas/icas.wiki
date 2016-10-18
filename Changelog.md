@@ -1,3 +1,9 @@
+# Release icas-1642-3
+    Sandbox: Tue, 18 Oct 2016
+    Production: Tue, 18 Oct 2016
+
+* internal improvements w.r.t search
+
 # Release icas-1642-2
     Sandbox: Mon, 17 Oct 2016
     Production: Mon, 17 Oct 2016

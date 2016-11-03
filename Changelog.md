@@ -1,3 +1,9 @@
+# Release icas-1642-15
+    Sandbox: Thu, 3 Nov 2016
+    Production: Thu, 3 Nov 2016
+
+* internal improvements, mainly to reporting and search
+
 # Release icas-1642-13
     Sandbox: Fri, 1 Nov 2016
     Production: Fri, 1 Nov 2016

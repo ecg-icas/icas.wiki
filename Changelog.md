@@ -2,6 +2,10 @@
     Sandbox: Tue, 6 Des 2016
     Production: -
 
+# Release icas-1647-15
+    Sandbox: Tue, 6 Des 2016
+    Production: Tue, 6 Des 2016
+
 # Release icas-1647-12
     Sandbox: Thu, 1 Des 2016
     Production: Thu, 1 Des 2016

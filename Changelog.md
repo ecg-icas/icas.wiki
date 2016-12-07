@@ -1,10 +1,10 @@
 # Release icas-1647-18
-    Sandbox: Wed, 8 Dec 2016
-    Production: Wed, 8 Dec 2016
+    Sandbox: Wed, 7 Dec 2016
+    Production: Wed, 7 Dec 2016
 
 # Release icas-1647-17
-    Sandbox: Tue, 7 Dec 2016
-    Production: Tue, 7 Dec 2016
+    Sandbox: Tue, 6 Dec 2016
+    Production: Tue, 6 Dec 2016
 
 # Release icas-1647-15
     Sandbox: Tue, 6 Dec 2016

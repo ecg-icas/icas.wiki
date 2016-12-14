@@ -1,6 +1,10 @@
+# Release icas-1650-3
+    Sandbox: Wed, 14 Dec 2016
+    Production: Wed, 14 Dec 2016
+
 # Release icas-1650-2
     Sandbox: Tue, 13 Dec 2016
-    Production: -
+    Production: Wed, 14 Dec 2016
 
 # Release icas-1650
     Sandbox: Mon, 12 Dec 2016

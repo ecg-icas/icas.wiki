@@ -1,6 +1,6 @@
 # Release icas-1703-6
     Sandbox: Mon, 30 Jan 2017
-    Production: -
+    Production: Tue, 31 Jan 2017
 
 # Release icas-1703-5
     Sandbox: -

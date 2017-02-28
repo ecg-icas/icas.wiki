@@ -1,6 +1,12 @@
+# Release icas-1709-01
+    Sandbox: Tue, 28 Feb 2017
+    Production: Tue, 28 Feb 2017
+
+* see icas-1707-01, package was rebuilt
+
 # Release icas-1707-01
     Sandbox: Tue, 21 Feb 2017
-    Production: Tue, 28 Feb 2017
+    Production: -
 
 * invisible ad now returns 404 instead of redirecting to external URL in case of url requests
 * fixes on internal connection drops, causing timeouts for users

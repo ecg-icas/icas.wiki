@@ -1,3 +1,12 @@
+# Release icas-1707-01
+    Sandbox: Tue, 21 Feb 2017
+    Production: Tue, 28 Feb 2017
+
+* invisible ad now returns 404 instead of redirecting to external URL in case of url requests
+* fixes on internal connection drops, causing timeouts for users
+* pilot on keyword search & campaigns (still invisible)
+* pilot on new way of calculating search rank of search results (still inactive)
+
 # Release icas-1703-23
     Sandbox: -
     Production: Fri, 24 Feb 2017

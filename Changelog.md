@@ -1,3 +1,9 @@
+# Release icas-1713-3
+    Sandbox: Fri, 31 Mar 2017
+    Production: Fri, 31 Mar 2017
+
+* internal stability improvements
+
 # Release icas-1713-1
     Sandbox: Tue, 28 Mar 2017
     Production: Tue, 28 Mar 2017

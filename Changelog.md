@@ -1,3 +1,9 @@
+# Release icas-1713-6
+    Sandbox: Thu, 6 Apr 2017
+    Production: Thu, 6 Apr 2017
+
+* data type casting hotfix for report/summary V2
+
 # Release icas-1713-5
     Sandbox: Thu, 6 Apr 2017
     Production: Thu, 6 Apr 2017

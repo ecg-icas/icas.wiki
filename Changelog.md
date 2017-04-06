@@ -1,3 +1,10 @@
+# Release icas-1713-5
+    Sandbox: Thu, 6 Apr 2017
+    Production: Thu, 6 Apr 2017
+
+* internal performance improvements
+* added /report/summary V2 (docs soon to be added)
+
 # Release icas-1713-3
     Sandbox: Fri, 31 Mar 2017
     Production: Fri, 31 Mar 2017

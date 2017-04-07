@@ -1,3 +1,9 @@
+# Release icas-1713-8
+    Sandbox: Fri, 7 Apr 2017
+    Production: Fri, 7 Apr 2017
+
+* internal monitoring improvement
+
 # Release icas-1713-7
     Sandbox: Thu, 6 Apr 2017
     Production: Thu, 6 Apr 2017

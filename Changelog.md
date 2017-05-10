@@ -1,3 +1,9 @@
+# Release icas-1719-6
+    Sandbox: Wed, 10 May 2017
+    Production: Wed, 10 May 2017
+
+* internal stability fix
+
 # Release icas-1719-2
     Sandbox: Tue, 09 May 2017
     Production: Tue, 09 May 2017

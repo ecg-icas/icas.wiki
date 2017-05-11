@@ -1,6 +1,6 @@
 # Release icas-1719-8
-    Sandbox: --
-    Production: --
+    Sandbox: Thu, 11 May 2017
+    Production: Thu, 11 May 2017
 
 * infinity integration
 

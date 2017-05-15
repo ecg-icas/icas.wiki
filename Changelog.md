@@ -1,6 +1,6 @@
 # Release icas-1719-11
     Sandbox: Mon, 15 May 2017
-    Production: --
+    Production: Mon, 15 May 2017
 
 # Release icas-1719-10
     Sandbox: Fri, 12 May 2017

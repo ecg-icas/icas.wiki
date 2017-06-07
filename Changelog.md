@@ -1,3 +1,9 @@
+# Release icas-1719-24
+    Sandbox: Wed, 07 June 2017
+    Production: Wed, 07 June 2017
+
+* small internal fix for customers setting wrong last-modified header on images
+
 # Release icas-1719-21
     Sandbox: Thu, 01 June 2017
     Production: Fri, 02 June 2017

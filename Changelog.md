@@ -1,5 +1,5 @@
 # Release icas-1729-6
-    Sandbox: pending (Mon, 31 July 2017)
+    Sandbox: Mon, 31 July 2017
     Production: pending (Mon, 31 July 2017)
 
 # Release icas-1729-1

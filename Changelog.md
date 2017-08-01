@@ -1,3 +1,10 @@
+# Release icas-1729-8
+    Sandbox: Tue, 01 August 2017
+    Production: Tue, 01 August 2017
+
+* Fix for giving correct HTTP error codes in case of wrong Content-Type headers and
+  some other scenarios
+
 # Release icas-1729-7
     Sandbox: Tue, 01 August 2017
     Production: Tue, 01 August 2017

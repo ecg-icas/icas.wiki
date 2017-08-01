@@ -1,3 +1,7 @@
+# Release icas-1729-7
+    Sandbox: in progress (Tue, 01 August 2017)
+    Production: in progress (Tue, 01 August 2017)
+
 # Release icas-1729-6
     Sandbox: Mon, 31 July 2017
     Production: Mon, 31 July 2017

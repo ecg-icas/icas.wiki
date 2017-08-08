@@ -1,3 +1,9 @@
+# Release icas-1729-10
+    Sandbox: Tue, 08 August 2017
+    Production: Tue, 08 August 2017
+
+* disabling DBA on prod
+
 # Release icas-1729-9
     Sandbox: Wed, 02 August 2017
     Production: Wed, 02 August 2017

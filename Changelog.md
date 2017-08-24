@@ -1,3 +1,7 @@
+# Release icas-1732-6
+    Sandbox: Thu, 24 August 2017
+    Production: Thu, 24 August 2017
+
 # Release icas-1732-5
     Sandbox: Wed, 23 August 2017
     Production: Wed, 23 August 2017

@@ -1,3 +1,7 @@
+# Release icas-1741-3
+    Sandbox: Wed, 11 October 2017
+    Production: Wed, 11 October 2017
+
 # Release icas-1741-2
     Sandbox: Mon, 09 October 2017
     Production: Mon, 09 October 2017

@@ -1,4 +1,9 @@
-iCAS is the eCG advertisement product for professional sellers. In the Netherlands the product is known as [Admarkt](https://admarkt.marktplaats.nl/) and in Denmark as [Topannoncer](https://topannoncer.dbabusiness.dk/). 
+iCAS is the eCG advertisement product for professional sellers. This product integrates into local eCG classifieds sites, and can be known under varying names:
+
+* Netherlands: [Admarkt](https://admarkt.marktplaats.nl/)
+* Denmark: [Topannoncer](https://topannoncer.dbabusiness.dk/)
+* Canada: [Admarkt}(https://admarkt.kijiji.ca/)
+* Belgium: [Admarkt](https://admarkt.2dehands.be/) 
 
 On this Github repo we will be hosting documentation, changelogs and open source tools. We will also track public issues via the Github issue tracker.
 

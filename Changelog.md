@@ -1,3 +1,9 @@
+# Release icas-1744-4
+    Sandbox: Wed, 25 October 2017
+    Production: Wed, 25 October 2017
+
+* add sellside call for getting mapping for adIds / externalIds
+
 # Release icas-1744-3
     Sandbox: Wed, 25 October 2017
     Production: Wed, 25 October 2017

@@ -1,3 +1,7 @@
+# Release icas-1745-10
+    Sandbox: Thu, 02 November 2017
+    Production: Thu, 02 November 2017
+
 # Release icas-1745-9
     Sandbox: Thu, 02 November 2017
     Production: Thu, 02 November 2017

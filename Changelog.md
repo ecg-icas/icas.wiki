@@ -1,6 +1,7 @@
 # Release icas-1746-2
     Sandbox: Wed, 15 November 2017
     Production: Wed, 15 November 2017
+* add sellside call GET /categories/statistics
 
 # Release icas-1746-1
     Sandbox: Wed, 15 November 2017

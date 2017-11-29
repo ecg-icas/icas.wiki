@@ -1,3 +1,8 @@
+# Release icas-1747-3
+    Sandbox: Wed, 29 November 2017
+    Production: Wed, 29 November 2017
+* GET /report V3 added
+
 # Release icas-1747-2
     Sandbox: Wed, 29 November 2017
     Production: Wed, 29 November 2017

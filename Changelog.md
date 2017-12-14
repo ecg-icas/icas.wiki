@@ -1,3 +1,7 @@
+# Release icas-1750-1
+    Sandbox: Thu, 14 December 2017
+    Production: Thu, 14 December 2017
+
 # Release icas-1750-rc1
     Sandbox: Wed, 13 December 2017
     Production: -

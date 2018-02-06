@@ -21,6 +21,6 @@ If you have questions then please join our [Google+ community](https://plus.goog
 
 For bugs and feature requests please open a Github issue.
 
-Have fun and a happy 2017
+Have fun and a happy 2018
 
-© 2017 - The iCAS Team
+© 2018 - The iCAS Team

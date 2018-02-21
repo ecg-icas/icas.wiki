@@ -1,3 +1,11 @@
+# Release icas-1807-7
+    Sandbox: Wed, 21 February 2018
+    Production: Wed, 21 February 2018
+
+# Release icas-1807-5
+    Sandbox: Fri, 16 February 2018
+    Production: Fri, 16 February 2018
+
 # Release icas-1807-4
     Sandbox: Fri, 16 February 2018
     Production: Fri, 16 February 2018

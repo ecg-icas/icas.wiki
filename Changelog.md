@@ -1,3 +1,8 @@
+# Release icas-1815-4
+    Sandbox: Fri, 13 April 2018
+    Production: Fri, 13 April 2018
+* bugfix wrt images on ads created in old console
+
 # Release icas-1815-1
     Sandbox: Thu, 12 April 2018
     Production: Thu, 12 April 2018

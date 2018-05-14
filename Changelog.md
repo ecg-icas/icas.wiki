@@ -1,3 +1,7 @@
+# Release icas-1820-1
+    Sandbox: Mon, 14 May 2018
+    Production: Mon, 14 May 2018
+
 # Release icas-1818-1
     Sandbox: Tue, 01 May 2018
     Production: Tue, 01 May 2018

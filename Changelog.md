@@ -1,3 +1,8 @@
+# Release icas-1830-3
+    Sandbox: Tue, 24 July 2018
+    Production: Tue, 24 July 2018
+* fix post ad response body missing
+
 # Release icas-1830-1
     Sandbox: Mon, 23 July 2018
     Production: Mon, 23 July 2018

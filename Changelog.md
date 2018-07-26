@@ -1,3 +1,9 @@
+# Release icas-1830-5
+    Sandbox: Thu, 26 July 2018
+    Production: Thu, 26 July 2018
+* buyside clickout url to https
+* fix update ad throwing HTTP 500 instead of 400 with validation failure information
+
 # Release icas-1830-4
     Sandbox: Wed, 25 July 2018
     Production: Wed, 25 July 2018

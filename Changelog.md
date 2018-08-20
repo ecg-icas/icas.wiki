@@ -1,6 +1,6 @@
 # Release icas-1833-14
     Sandbox: Mon, 20 August 2018
-    Production: -
+    Production: Mon, 20 August 2018
 
 # Release icas-1833-13
     Sandbox: Mon, 20 August 2018

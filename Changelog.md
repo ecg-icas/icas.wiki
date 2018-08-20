@@ -1,3 +1,8 @@
+# Release icas-1833-12
+    Sandbox: Mon, 20 August 2018
+    Production: Mon, 20 August 2018
+* stop pushing ad_performance data to DWH for KJCA
+
 # Release icas-1833-11
     Sandbox: Mon, 20 August 2018
     Production: Mon, 20 August 2018

@@ -1,4 +1,9 @@
-# Release icas-1834-release
+# Release icas-1834-2
+    Sandbox: Wed, 22 August 2018
+    Production: Wed, 22 August 2018
+* now possible to activate paused ads which have no budget anymore; ad will be in BUDGET_REACHED or DAILY_LIMIT_REACHED after that.
+
+# Release icas-1834-1
     Sandbox: Tue, 21 August 2018
     Production: Tue, 21 August 2018
 

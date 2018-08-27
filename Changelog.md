@@ -1,3 +1,7 @@
+# Release icas-1835-rc1
+    Sandbox: Mon, 27 August 2018
+    Production: -
+
 # Release icas-1834-4
     Sandbox: Thu, 23 August 2018
     Production: Thu, 23 August 2018

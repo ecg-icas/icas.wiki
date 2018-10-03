@@ -1,3 +1,7 @@
+# Release icas-1840-2
+    Sandbox: Wed, 03 October 2018
+    Production: Wed, 03 October 2018
+
 # Release icas-1840-1
     Sandbox: Wed, 03 October 2018
     Production: Wed, 03 October 2018

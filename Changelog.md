@@ -1,8 +1,6 @@
 # Release icas-1840-3
     Sandbox: Thu, 04 October 2018
     Production: Thu, 04 October 2018
-* remove PII data from odin data & add image count
-* add more charts for daily email
 
 # Release icas-1840-2
     Sandbox: Wed, 03 October 2018

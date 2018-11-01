@@ -1,6 +1,6 @@
 # Release icas-1844-6
     Sandbox: Thu, 01 November 2018
-    Production: -
+    Production: Thu, 01 November 2018
 
 # Release icas-1844-5
     Sandbox: Thu, 01 November 2018

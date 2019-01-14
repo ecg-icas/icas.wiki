@@ -1,7 +1,6 @@
 # Release icas-1902-8
     Sandbox: Mon, 14 January 2019
     Production: Mon, 14 January 2019
-* small bug on admin frontend
 
 # Release icas-1902-6
     Sandbox: Wed, 09 January 2019

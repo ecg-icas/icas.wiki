@@ -1,6 +1,6 @@
 # Release icas-1904-2
     Sandbox: Tue, 22 January 2019
-    Production: 
+    Production: Tue, 22 January 2019
 
 # Release icas-1904-1
     Sandbox: Mon, 21 January 2019

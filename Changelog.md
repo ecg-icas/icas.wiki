@@ -1,6 +1,6 @@
 # Release icas-1912-9
     Sandbox: Tue, 26 March 2019
-    Production: -
+    Production: Tue, 26 March 2019
 
 # Release icas-1912-8
     Sandbox: Fri, 22 March 2019

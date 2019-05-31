@@ -1,3 +1,7 @@
+# Release vostok-stage1-2
+    Sandbox: Fri, 31 May 2019
+    Production: Fri, 31 May 2019
+
 # Release icas-1922-2
     Sandbox: Thu, 30 May 2019
     Production: Thu, 30 May 2019

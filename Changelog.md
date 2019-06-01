@@ -1,3 +1,7 @@
+# Release vostok-stage1-3
+    Sandbox: Sat, 01 June 2019
+    Production: Sat, 01 June 2019
+
 # Release vostok-stage1-2
     Sandbox: Fri, 31 May 2019
     Production: Fri, 31 May 2019

@@ -1,3 +1,7 @@
+# Release icas-1922-5
+    Sandbox: Tue, 04 June 2019
+    Production: Tue, 04 June 2019
+
 # Release vostok-stage3-5
     Sandbox: Mon, 03 June 2019
     Production: Mon, 03 June 2019

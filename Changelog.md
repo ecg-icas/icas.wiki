@@ -1,3 +1,7 @@
+# Release icas-1926-1
+    Sandbox: Mon, 24 June 2019
+    Production: Mon, 24 June 2019
+
 # Release icas-1925-2
     Sandbox: Wed, 19 June 2019
     Production: Wed, 19 June 2019

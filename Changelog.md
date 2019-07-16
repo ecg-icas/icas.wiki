@@ -1,3 +1,7 @@
+# Release icas-1928-2
+    Sandbox: Tue, 16 July 2019
+    Production: -
+
 # Release icas-1928-1
     Sandbox: Wed, 10 July 2019
     Production: Thu, 11 July 2019

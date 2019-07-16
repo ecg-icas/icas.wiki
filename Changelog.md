@@ -1,3 +1,8 @@
+# Release icas-1928-4
+    Sandbox: Tue, 16 July 2019
+    Production: Tue, 16 July 2019
+* reverted icas-1928-3
+
 # Release icas-1928-3
     Sandbox: Tue, 16 July 2019
     Production: Tue, 16 July 2019

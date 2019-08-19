@@ -1,7 +1,6 @@
 iCAS is the eCG advertisement product for professional sellers. This product integrates into local eCG classifieds sites, and can be known under varying names:
 
 * Netherlands: [Admarkt](https://admarkt.marktplaats.nl/)
-* Denmark: [Topannoncer](https://topannoncer.dbabusiness.dk/)
 * Canada: [Admarkt](https://admarkt.kijiji.ca/)
 * Belgium: [Admarkt](https://admarkt.2dehands.be/) 
 
@@ -17,7 +16,7 @@ We currently have the following documentation online:
 
 Please also read [How we release](https://github.com/ecg-icas/icas/wiki/How-do-we-release) to understand how we handle new versions, bugfixes, etc.
 
-If you have questions then please join our [Google+ community](https://plus.google.com/communities/110150351420667771335?cfem=1). 
+If you have questions then please reach out in our discord (invite only), or to your contact at Marktplaats.nl, Kijiji.ca or 2dehands.be/2ememain.be.
 
 For bugs and feature requests please open a Github issue.
 

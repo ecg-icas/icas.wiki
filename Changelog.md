@@ -1,9 +1,12 @@
+# Release icas-1939-1
+    Sandbox: Mon, 23 September 2019
+    Production: Mon, 23 September 2019
+
 # Release icas-1938-8
     Sandbox: Mon, 23 September 2019
     Production: Mon, 23 September 2019
 
 # Release icas-1938-6 
-_not released yet (waiting for Coen)_
 
     Sandbox: Thu, 19 September 2019
     Production: Thu, 19 September 2019

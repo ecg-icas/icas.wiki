@@ -20,4 +20,4 @@ If you have questions then please reach out in our discord (invite only), or to 
 
 For bugs and feature requests please open a Github issue.
 
-© 2019 - The iCAS Team
+© 2023 - The iCAS Team
